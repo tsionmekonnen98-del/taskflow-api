@@ -56,3 +56,25 @@ Response body:
 ## 7. Conclusion
 
 This investigation helped me understand how HTTP requests and responses work, how Node.js creates a server, and how API endpoints return JSON data.
+## Day 6: API Testing with Postman
+
+### Endpoints Tested
+
+| Method | Endpoint | Expected Status |
+|---|---|---|
+| GET | / | 200 OK |
+| GET | /health | 200 OK |
+| GET | /unknown | 404 Not Found |
+
+### Evidence
+
+- get-home.png – Tests the home endpoint.
+- get-health.png – Tests the health endpoint.
+- get-404.png – Tests an unknown endpoint.
+
+### What I Learned
+
+- Postman is used to test APIs.
+- GET requests retrieve information from a server.
+- HTTP status codes show the result of a request.
+- A 404 status means the requested route was not found.
